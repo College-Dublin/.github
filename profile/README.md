@@ -1,64 +1,32 @@
-# README-profissional-College-Dublin
+![College Work: Nathalia Macedo, BSc in Computing](https://raw.githubusercontent.com/NathyMacedo19/NathyMacedo19/main/assets/college-banner.png)
 
-🎓 College-Dublin
+# College-Dublin
 
-Computer Science • Academic Projects • Software Development
+Coursework from my **BSc in Computing at Dorset College Dublin**: assignments, class exercises and practical work, organised by module.
 
-Welcome to College-Dublin — a collection of academic projects, assignments, exercises, and practical work developed throughout my Computer Science studies at Dorset College Dublin.
+I'm Nathalia Macedo, a Production Engineer in my final year of the course. My main projects and games are on my personal profile, [@NathyMacedo19](https://github.com/NathyMacedo19). This organisation is the archive of how I got there.
 
-This organization documents my learning journey across software development, web development, mobile applications, object-oriented programming, testing, and DevOps.
+## Modules
 
-👩‍💻 About
+| Module | Repositories | Built with |
+|---|---|---|
+| Mobile App Development 1 | [Kotlin basics (CA1)](https://github.com/College-Dublin/mobiledevelopment-1-kotlin-basic-assignment-01) · [Hostel Review app (CA2)](https://github.com/College-Dublin/mobiledevelopment-1-hostel-review-app) · [My Playlist app (CA4)](https://github.com/College-Dublin/mobiledevelopment-1-my-playlist-app) | Kotlin, Android |
+| Modern Programming Principles and Practice | [Assessment S1](https://github.com/College-Dublin/modernprogramming-oop-assignment-2025-s1) · [Assessment 1](https://github.com/College-Dublin/modernprogramming-oop-assignment-1-2025-s2) · [Assessment 2](https://github.com/College-Dublin/modernprogramming-oop-assignment-2-2025-s2) · [Assessment 3](https://github.com/College-Dublin/modernprogramming-oop-assignment-3-2025-s2) | C#, MVC |
+| UI/UX | [UI-UX-projects](https://github.com/College-Dublin/UI-UX-projects) | HTML, CSS |
+| Programming | [Programming assignment 1](https://github.com/College-Dublin/Programming-assignment) | Python |
 
-I'm Nathalia Macedo, a Computer Science student based in Dublin.
+## What I practise here
 
-This organization serves as an academic portfolio where I keep my coursework organized by subject and technology.
+- Object-oriented programming and MVC in C#
+- Android apps in Kotlin
+- Web pages and interfaces with HTML, CSS and JavaScript
+- Python fundamentals
+- Version control with Git and GitHub
 
-🚀 Learning by building, experimenting, testing, and improving.
+Some repositories are small class exercises and others are graded assignments, so the size and polish vary.
 
-🧭 Explore the Projects
-Area	Focus
-🌐 Frontend Development	HTML, JavaScript, APIs and web applications
-💻 Object-Oriented Programming	C#, MVC, Entity Framework and application development
-📱 Mobile App Development	Kotlin and Android applications
-⚙️ DevOps & Testing	GitHub Actions, workflows and testing
-📚 Academic & Learning	Coursework, GitHub and general learning projects
+## Links
 
-
-🎯 Goals
-
-Through these projects, I am developing practical experience in:
-
-Building software applications
-Object-oriented programming
-Web development
-Mobile application development
-Working with APIs
-Software testing
-Version control with Git
-CI/CD concepts
-Working with GitHub Actions
-Learning new technologies through practical projects
-🔗 Links
-
-GitHub:
-https://github.com/NathyMacedo19
-
-Portfolio:
-https://github.com/NathyMacedo19/NathyMacedo19.github.io
-
-⭐ About This Organization
-
-This organization is primarily an academic archive and learning portfolio.
-
-Repositories may represent assignments, classroom exercises, experiments, or coursework and therefore may vary in complexity.
-
-The goal is to document the learning process, practical experience, and progression throughout my Computer Science studies.
-
-<div align="center">
-
-🎓 Computer Science • Dublin • Software Development
-
-Learning → Building → Testing → Improving
-
-</div>
+[![Profile](https://img.shields.io/badge/GitHub-NathyMacedo19-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/NathyMacedo19)
+[![Games](https://img.shields.io/badge/itch.io-NathyUI-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)](https://nathyui.itch.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nathalia--macedo-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nathalia-macedo/)
